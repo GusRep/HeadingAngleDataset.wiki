@@ -4,9 +4,9 @@
 > Title: Ground truth generation on stereo video by using satellite markers. Application for the creation of the first dataset for remote estimation of car pose in the PTW crash context.
 >
 
-## First Heading Angle Dataset for PTW (Powered Two-Wheeler) safety !
+## First Heading Angle Dataset for PTW  safety !
 
-The acronym PTWs is used to describe the set of vehicles constituted for:
+The acronym PTW (Powered Two-Wheeler) is used to describe the set of vehicles constituted for:
 * electric bicycles or pedelecs
 * mofas and mopeds
 * scooters
