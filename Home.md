@@ -11,6 +11,7 @@ This stereo video dataset contains ground truth information. The ground truth al
 
 ## Conceptual explanation of the contents of the dataset
 In the next pictures is showed a representative example ussing the "satellite marker" method. After that, an accurate tridimentional localization of the marker on the top of the car (checkerboard) provides ground truth regarding to the car pose.
+
 ![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Idea.png)
 
 Detection of the satellite marker in a single frame of a video stereo sequence.
