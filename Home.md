@@ -20,6 +20,7 @@ Detection of the satellite marker in a single frame of a video stereo sequence.
 
 Remark: all the videos provided in the dataset are rectified.
 
+The number displayed within the 3D pose of the marker corresponds to the frame number in the stereo video sequence. 
 ![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Extrinsic01.png)
 ![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Extrinsic02.png)
 
