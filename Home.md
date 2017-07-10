@@ -1,3 +1,6 @@
+> More information can be found in the publication presented in the 10th International Conference on Machine Vision (November 13-15, 2017 | Vienna, Austria).
+> Title: Lalala
+
 ## Welcome to the first Heading Angle Dataset for PTW (Powered Two-Wheeler) safety !
 
 The acronym PTWs is used to describe the set of vehicles constituted for:
@@ -9,9 +12,6 @@ The acronym PTWs is used to describe the set of vehicles constituted for:
  
 This stereo video dataset contains ground truth information. The ground truth allows to assess computer vision or machine vision algorithms against the 6 DoF orientation information of the scene. 
 
-> More information can be found in the publication presented in the 10th International Conference on Machine Vision (November 13-15, 2017 | Vienna, Austria).
-> Title: Lalala
- 
 
 ## Conceptual explanation of the contents of the dataset
 In the next pictures is showed a representative example ussing the "satellite marker" method. After that, an accurate tridimentional localization of the marker on the top of the car (checkerboard) provides ground truth regarding to the car pose.
