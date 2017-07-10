@@ -22,5 +22,6 @@ Remark: all the videos provided in the dataset are rectified.
 
 ![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Extrinsic01.png)
 ![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Extrinsic02.png)
-Error quantification:
+
+Quantification of error:
 ![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Extrinsic03errors.png)
