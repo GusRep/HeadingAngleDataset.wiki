@@ -1,6 +1,8 @@
+>
 > Aditional information can be found in the publication presented at the 10th International Conference on Machine Vision (ICMV2017 | November 13-15, 2017 | Vienna, Austria).
 >
 > Title: Ground truth generation on stereo video by using satellite markers. Application for the creation of the first dataset for remote estimation of car pose in the PTW crash context.
+>
 
 ## Welcome to the first Heading Angle Dataset for PTW (Powered Two-Wheeler) safety !
 
