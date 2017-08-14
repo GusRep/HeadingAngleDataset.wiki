@@ -31,7 +31,13 @@ Quantification of error:
 ## Pictograms describing of the maneuvers of the dataset
 The pictures below are a top view representation of the intersection layout and the red arrows describes the trajectory of the target car when it moves. The number of each arrow represents the scenario.
 ![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Toy%20scenarios.jpg)
-For example the scenario called "toy07" will describe a trajectory as indicated for the arrow 7.
+
+For example the scenario called "toy07" will describe a trajectory as indicated for the arrow 7. Below is showed the results of the 6DoF obtained from the satellite marker.
+
+## Detail of the three orientations of the satellite marker
+The next images present the location of the satellite marker over the target car. This information is relevant for the ground truth utilization, anyway in order to obtain the heading angle of the vehicle, it is only necessary to see the rotational component about the vertical axis (Y axis).
+![](https://github.com/GusRep/HeadingAngleDataset/blob/master/ToyDimensions.png)
+ 
 
 >
 > Additional information can be found in the publication presented at the 10th International Conference on Machine Vision (ICMV2017 | November 13-15, 2017 | Vienna, Austria).
