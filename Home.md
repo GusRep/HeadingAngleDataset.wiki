@@ -11,7 +11,7 @@ This stereo video dataset contains ground truth information. The ground truth al
 
 
 ## Conceptual explanation of the contents of the dataset
-In the next pictures is showed a representative example ussing the "satellite marker" method. After that, an accurate tridimentional localization of the marker on the top of the car (checkerboard) provides ground truth regarding to the car pose.
+In the next pictures is showed a representative example using the "satellite marker" method. After that, an accurate tridimensional localization of the marker on the top of the car (checkerboard) provides ground truth regarding to the car pose.
 
 ![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Idea.png)
 
@@ -28,8 +28,13 @@ The number displayed within the 3D pose of the marker corresponds to the frame n
 Quantification of error:
 ![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Extrinsic03errors.png)
 
+## Pictograms describing of the maneuvers of the dataset
+The pictures below are a top view representation of the intersection layout and the red arrows describes the trajectory of the target car when it moves. The number of each arrow represents the scenario.
+![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Toy%20scenarios.jpg)
+For example the scenario called "toy07" will describe a trajectory as indicated for the arrow 7.
+
 >
-> Aditional information can be found in the publication presented at the 10th International Conference on Machine Vision (ICMV2017 | November 13-15, 2017 | Vienna, Austria).
+> Additional information can be found in the publication presented at the 10th International Conference on Machine Vision (ICMV2017 | November 13-15, 2017 | Vienna, Austria).
 >
 > Title: First stereo video dataset with ground truth for remote car pose estimation using satellite markers.
 >
