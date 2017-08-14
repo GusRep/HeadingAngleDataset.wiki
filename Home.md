@@ -34,8 +34,11 @@ The pictures below are a top view representation of the intersection layout and 
 
 For example the scenario called "toy07" will describe a trajectory as indicated for the arrow 7. Below is showed the results of the 6DoF obtained from the satellite marker.
 
+![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Combined%20intrinsec.png)
+
 ## Detail of the three orientations of the satellite marker
 The next images present the location of the satellite marker over the target car. This information is relevant for the ground truth utilization, anyway in order to obtain the heading angle of the vehicle, it is only necessary to see the rotational component about the vertical axis (Y axis).
+
 ![](https://github.com/GusRep/HeadingAngleDataset/blob/master/ToyDimensions.png)
  
 
