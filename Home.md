@@ -32,7 +32,8 @@ Quantification of error:
 The pictures below are a top view representation of the intersection layout and the red arrows describes the trajectory of the target car when it moves. The number of each arrow represents the scenario.
 ![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Toy%20scenarios.jpg)
 
-For example the scenario called "toy07" will describe a trajectory as indicated for the arrow 7. Below is showed the results of the 6DoF obtained from the satellite marker.
+For example, the maneuver called "toy07" describe a trajectory as indicated by the arrow 7. 
+Below are showed the results of the 6DoF obtained from the satellite marker. Note that the top trail belongs to "toy07" while the inferior trail corresponds to the "etalon" of the satellite marker method.
 
 ![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Combined%20intrinsec.png)
 
@@ -41,6 +42,7 @@ The next images present the location of the satellite marker over the target car
 
 ![](https://github.com/GusRep/HeadingAngleDataset/blob/master/ToyDimensions.png)
  
+
 
 >
 > Additional information can be found in the publication presented at the 10th International Conference on Machine Vision (ICMV2017 | November 13-15, 2017 | Vienna, Austria).
