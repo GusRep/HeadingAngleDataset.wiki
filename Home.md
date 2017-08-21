@@ -51,5 +51,6 @@ The next images present the location of the satellite marker over the target car
 >
 
 ## Real cases... COMING SOON !
-We are working in a field test campaign including two instrumented vehicles and accurate geo-localization systems (4cm of accuracy). The DGPS (yellow antennas) data will be used for validation purposes of the ground truth generated with the satellite marker method.
+We are working in a field test campaign including two instrumented vehicles and accurate geo-localization systems (4cm of accuracy). The DGPS (yellow antennas) data is used only for validation purposes of the ground truth generated with the satellite marker method.
+However, the complexity of the implementation in real cases will make more limited the number the PTW crash accident scenarios to emulate with respect to the cases implemented with the scale model.
 ![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Panda.png)
