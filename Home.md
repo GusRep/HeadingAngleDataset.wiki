@@ -18,8 +18,11 @@ In the next pictures is showed a representative example using the "satellite mar
 Detection of the satellite marker in a single frame of a video stereo sequence.
 ![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Toy%20panel%20orientation.png)
 
+Coordinates reference system:
+![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Fig3b.png)
 
-Remark: all the videos provided in the dataset are rectified.
+
+**Remark:** all the videos provided in the dataset are rectified.
 
 The number displayed within the 3D pose of the marker corresponds to the frame number in the stereo video sequence. 
 ![](https://github.com/GusRep/HeadingAngleDataset/blob/master/Extrinsic01.png)
